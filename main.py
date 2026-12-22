@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>· ──⋆｡˚☆˚｡⋆── ·</title>
+  <title>──⋆｡˚☆˚｡⋆──</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -231,7 +231,7 @@
         </div>
       </div>
       <h1 class="cosmic-title text-3xl sm:text-4xl font-bold tracking-wider bg-gradient-to-r from-cyan-200 via-white to-violet-300 bg-clip-text text-transparent">
-        · ──⋆｡˚☆˚｡⋆── ·
+        ──⋆｡˚☆˚｡⋆──
       </h1>
       <p class="text-xs sm:text-sm text-slate-300/80">
         하트는 메뉴 당 1회만 누를 수 있습니다
